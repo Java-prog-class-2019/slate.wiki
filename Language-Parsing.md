@@ -1,4 +1,4 @@
-_Slate_ lexes and parses user inputs using a tool called [ANTLR v4](https://antlr.org), which is great for a number of reasons, including the ability to redefine and alias commands with relative ease, along with effortless syntax validation.
+_Slate_ lexes and parses user inputs using a tool called [ANTLR v4](https://antlr.org), which is great for a number of reasons, including the ability to redefine and alias [commands](commands) with relative ease, along with effortless syntax validation.
 
 # Defining language using ANTLR .g4 grammar files
 
