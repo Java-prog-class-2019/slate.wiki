@@ -5,4 +5,4 @@ Here, you can find crude rationalizations for all of the abjectly miserable thin
 Just kidding, but not really. Here, you can find all of our reasoning behind the features of the game, as well as extra information that may not be gleaned from a quick reading of the comments. Hope you find what you're looking for!
 
 -Silas Bartha [@exVacuum](https://github.com/exVacuum) <br>
--Evan Pratten [@Ewpratten](https://github.com/Ewpratten)
+-Evan Pratten [@ewpratten](https://github.com/ewpratten)
