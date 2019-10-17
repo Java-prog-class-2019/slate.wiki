@@ -6,7 +6,7 @@ The command language used in _Slate_ is defined in an ANTLR grammar file, which 
 
 ## Lexer Rules
 
-Lexer rules define the **tokens** that can be recognized, as well as the **fragments** that make up these tokens. Fragments are essentially smaller definitions that can be used to simplify the grammar, but are not themselves counted as tokens. Essentially, a larger number of fragments reduces the number of tokens necessary in the grammar. For example, defining fragments `A : ('A'|'a')` and `B : ('B'|'b')` to be case-insensitive allows a token to be defined as `(A B)`, which is more readable than defining it as `(('A'|'a') ('B'|'b'))`  Tokens are the building block of the grammar, used to construct parser rules. In _Slate_, token recognition also plays a critical part in determining both command type and the value of user-inputted arguments.
+Lexer rules define the **tokens** that can be recognized, as well as the **fragments** that make up these tokens. Fragments are essentially smaller definitions that can be used to simplify the grammar, but are not themselves counted as tokens. Essentially, a larger number of fragments reduces the number of tokens necessary in the grammar. For example, defining fragments `A : ('A'|'a')` and `B : ('B'|'b')` to be case-insensitive allows a token to be defined as `(A B)`, which is more readable than defining it as `(('A'|'a') ('B'|'b'))`. Tokens are the building block of the grammar, used to construct parser rules. In _Slate_, token recognition also plays a critical part in determining both command type and the value of user-inputted arguments.
 
 ## Parser Rules
 
