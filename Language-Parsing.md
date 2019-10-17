@@ -119,7 +119,7 @@ HashMap<Integer, CommInterface> commandMap = new HashMap<Integer, CommInterface>
 commandMap.put(SlateParser.SAY, new SayCommand((context.getToken(SlateParser.TEXT,0))!=null?(context.getToken(SlateParser.TEXT,0)).getText():null));
 //etc...
 
-//Execute Proper Command                                                                          n
+//Execute Proper Command                                                                          
 CommInterface command = commandMap.get(type);
 command.execute();
 ```
