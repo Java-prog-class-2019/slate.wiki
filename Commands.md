@@ -405,4 +405,4 @@ Aliases:
 ### SECRET COMMAND
 Psst... kid. Try typing:<br>
 `super long secret command designed to demonstrate the ease by which one can create an aliasable command of any length`
-what could go wrong?
+ What could go wrong?
