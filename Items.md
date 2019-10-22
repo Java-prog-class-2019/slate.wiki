@@ -22,7 +22,7 @@ Keys are important items that are used to open [**Locked Containers**](https://g
 <details>
 <summary>Spoiler</summary>
 
-In order to open _The Vault_ at the end of the game, the player must collect 5 keys.
+In order to open _The Vault_ at the end of the game, the player must collect 2 keys.
 
 </details>
 
