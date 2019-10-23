@@ -396,6 +396,7 @@ You are a terrible person.
 
 Aliases:
 * exit
+* experience die
 
 ***
 
